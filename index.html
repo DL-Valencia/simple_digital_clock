@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,8 +9,10 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Orbitron:wght@400;700&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
     <div class="clock-container">
         <div class="glass-clock">
@@ -22,8 +25,19 @@
                 <span id="seconds">00</span>
                 <span id="ampm" class="ampm">AM</span>
             </div>
+            <div class="city-selector">
+                <div class="city active" data-timezone="Asia/Manila">Manila (PH)</div>
+                <div class="city" data-timezone="Asia/Tokyo">Tokyo (JP)</div>
+                <div class="city" data-timezone="Europe/London">London (UK)</div>
+                <div class="city" data-timezone="America/New_York">New York (US)</div>
+                <div class="city" data-timezone="Australia/Sydney">Sydney (AU)</div>
+                <div class="city" data-timezone="Asia/Seoul">Seoul (KR)</div>
+                <div class="city" data-timezone="Europe/Paris">Paris (FR)</div>
+                <div class="city" data-timezone="Asia/Singapore">Singapore (SG)</div>
+            </div>
         </div>
     </div>
     <script src="script.js"></script>
 </body>
+
 </html>
