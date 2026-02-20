@@ -1,0 +1,106 @@
+:root {
+    --primary-color: #00f2fe;
+    --secondary-color: #4facfe;
+    --bg-color: #0d0d12;
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --text-color: #ffffff;
+    --shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(79, 172, 254, 0.15) 0, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(0, 242, 254, 0.15) 0, transparent 50%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-color);
+    overflow: hidden;
+}
+
+.clock-container {
+    perspective: 1000px;
+}
+
+.glass-clock {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 3rem 4rem;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.glass-clock:hover {
+    transform: translateY(-5px) scale(1.02);
+}
+
+.date-display {
+    font-size: 1.1rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-bottom: 1.5rem;
+    color: var(--secondary-color);
+    text-transform: uppercase;
+}
+
+.time-display {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 5rem;
+    font-weight: 700;
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    text-shadow: 0 0 20px rgba(0, 242, 254, 0.3);
+}
+
+.separator {
+    color: var(--glass-border);
+    animation: blink 1s infinite;
+}
+
+.ampm {
+    font-size: 1.5rem;
+    margin-left: 1rem;
+    color: var(--primary-color);
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+    .glass-clock {
+        padding: 2rem;
+        margin: 1rem;
+    }
+    
+    .time-display {
+        font-size: 3rem;
+    }
+    
+    .date-display {
+        font-size: 0.9rem;
+    }
+    
+    .ampm {
+        font-size: 1rem;
+    }
+}
